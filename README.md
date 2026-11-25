@@ -1,7 +1,8 @@
-# Кипр: тренажёр к экзамену
+# Cyprus: exam trainer
 
-Тренажёр к экзамену на знание Кипра (культура и реалии): 490 карточек, план до даты экзамена, связки, «Верно или нет», словарь.
+A trainer for the exam on knowledge of Cyprus (culture and current affairs), in Russian: 490+ cards, a plan up to
+the exam date, links between cards, true-or-false checks, past exams, people, a map.
 
-Открыть: https://evstifeev-a-s.github.io/cyprus-exam-trainer/
+Open: https://evstifeev-a-s.github.io/cyprus-exam-trainer/
 
-Прогресс хранится в браузере на устройстве. На iPhone добавь страницу на экран «Домой» и занимайся только оттуда.
+Progress is kept in the browser on the device. On iPhone, add the page to the Home Screen and study only from there.
