@@ -4,6 +4,10 @@ Trainer for the exam on knowledge of Cyprus (culture and current affairs), in Ru
 a plan adapted to the exam date, «Связки», «Верно или нет», a word list, past exams, people, a map. This file is for
 any agent; `CLAUDE.md` only imports it. Decisions: `docs/DECISIONS.md`. UI words → code: `docs/GLOSSARY.md`.
 
+## Operator
+
+The operator reads nothing in this repository; whatever he needs goes into the chat reply. Reply in Russian, terse, plain language (gloss each term once, every number with its unit and meaning), no sycophancy.
+
 **This repository is public, and GitHub Pages serves the whole `main` branch** (root, Jekyll build): every pushed
 file, docs and `work/` included, is readable by anyone. The trainer is de-personalised for sharing: never add personal
 data, names, results or local paths.
