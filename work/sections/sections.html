@@ -1,0 +1,71 @@
+<section id="v-exams" hidden>
+  <div id="xHome" style="display:flex;flex-direction:column;gap:14px">
+    <p class="note">Шесть последних экзаменов, вопросы и варианты — как на экзамене (по сборнику Hallouminati). 25 вопросов, 45 минут; для гражданства нужно 15 верных, для ПМЖ — 13. Перевод вопроса — по кнопке; разбор с пояснениями — после сдачи. Ошибки возвращают связанные карточки в «Вспомнить».</p>
+    <div class="xlist" id="xList"></div>
+    <label class="opt"><input type="checkbox" id="xTimer"> таймер 45 минут, как на экзамене</label>
+    <label class="opt"><input type="checkbox" id="xInstant"> показывать верный ответ сразу после выбора</label>
+  </div>
+  <div id="xStage" hidden style="display:flex;flex-direction:column;gap:12px">
+    <div class="prog"><span id="xLeft"></span><span class="xclock" id="xClock"></span><button id="xStop">Выйти</button></div>
+    <div class="xdots" id="xDots"></div>
+    <div class="flash">
+      <div class="cue xq" id="xQ" lang="el"></div>
+      <button class="lnk" id="xTrBtn">Перевод вопроса</button><div class="xwr" id="xTr" hidden></div>
+      <div id="xMap" hidden></div>
+      <div class="xopts" id="xOpts"></div>
+      <div class="xwhy" id="xWhy" hidden></div>
+    </div>
+    <p class="note warn" id="xNote" hidden></p>
+    <div class="actions two"><button id="xPrev">Назад</button><button id="xNext">Дальше</button></div>
+  </div>
+  <div id="xDone" hidden style="display:flex;flex-direction:column;gap:12px">
+    <div class="xscore" id="xScore"></div>
+    <div class="row"><button id="xAgain" class="primary">Решить ещё раз</button><button id="xBack">К списку экзаменов</button></div>
+    <label class="opt"><input type="checkbox" id="xOnlyWrong"> только ошибки</label>
+    <div class="xreview" id="xReview"></div>
+  </div>
+</section>
+
+<section id="v-people" hidden>
+  <div id="pHome" style="display:flex;flex-direction:column;gap:14px">
+    <p class="note">Кто сейчас на главных постах — по состоянию на ноябрь 2026. На экзамене эти вопросы есть в каждом варианте. Тренировка — 10 вопросов «должность → кто» и «человек → какая должность».</p>
+    <div class="stats three" id="pStats"></div>
+    <div class="row"><button id="pStart" class="primary">Начать тренировку</button>
+      <div class="seg"><button id="pBrief" aria-pressed="true">Кратко</button><button id="pFull" aria-pressed="false">Подробно</button></div></div>
+    <p class="note" id="pNote" role="status" hidden></p>
+    <div id="pList"></div>
+  </div>
+  <div id="pStage" hidden style="display:flex;flex-direction:column;gap:12px">
+    <div class="prog"><span id="pLeft"></span><button id="pStop">Закончить</button></div>
+    <div class="flash">
+      <div class="meta" id="pAsk"></div>
+      <div class="cue" id="pCue" lang="el"></div>
+      <div class="xopts" id="pOpts"></div>
+      <div class="xwhy" id="pWhy" hidden></div>
+    </div>
+    <div class="actions"><button id="pNext" class="primary" hidden>Дальше</button></div>
+  </div>
+</section>
+
+<section id="v-map" hidden>
+  <div id="mHome" style="display:flex;flex-direction:column;gap:14px">
+    <div class="stats three" id="mStats"></div>
+    <button id="mStart" class="primary">Начать тренировку: 10 мест</button>
+    <p class="note" id="mNote" role="status" hidden></p>
+    <div class="mapbox" id="mMap"></div>
+    <p class="note" id="mInfo" role="status"></p>
+    <div id="mList"></div>
+    <p class="note small">Контур острова и границы районов — по открытым данным (источник указан в «Как учить»). Точки — центр места; у хребтов, заливов и полуостровов — середина.</p>
+  </div>
+  <div id="mStage" hidden style="display:flex;flex-direction:column;gap:12px">
+    <div class="prog"><span id="mLeft"></span><button id="mStop">Закончить</button></div>
+    <div class="flash">
+      <div class="cue xq" id="mAsk" lang="el"></div>
+      <div class="note" id="mAskRu"></div>
+      <div class="mapbox" id="mQMap"></div>
+      <div class="xopts" id="mOpts"></div>
+      <div class="xwhy" id="mWhy" hidden></div>
+    </div>
+    <div class="actions"><button id="mNext" class="primary" hidden>Дальше</button></div>
+  </div>
+</section>

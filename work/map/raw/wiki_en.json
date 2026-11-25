@@ -1,0 +1,2289 @@
+{
+ "Achna": {
+  "title": "Achna",
+  "qid": "Q340568",
+  "coord": [
+   35.05527778,
+   33.78444444
+  ]
+ },
+ "Achna Dam": null,
+ "Adonis Baths": {
+  "title": "Adonis Baths",
+  "qid": "Q22991909",
+  "coord": [
+   34.87138889,
+   32.43583333
+  ]
+ },
+ "Agia Kyriaki Chrysopolitissa": null,
+ "Agia Solomoni Catacomb": null,
+ "Agios Amvrosios, Kyrenia": {
+  "title": "Agios Amvrosios, Kyrenia",
+  "qid": "Q3556294",
+  "coord": [
+   35.34055556,
+   33.58166667
+  ]
+ },
+ "Agios Athanasios, Cyprus": {
+  "title": "Agios Athanasios, Cyprus",
+  "qid": "Q3606577",
+  "coord": [
+   34.70861111,
+   33.05027778
+  ]
+ },
+ "Agios Dometios": {
+  "title": "Ayios Dhometios",
+  "qid": "Q2430460",
+  "coord": [
+   35.18333333,
+   33.33333333
+  ]
+ },
+ "Agios Epiktitos": {
+  "title": "Agios Epiktitos",
+  "qid": "Q4692627",
+  "coord": [
+   35.32166667,
+   33.38833333
+  ]
+ },
+ "Agios Georgios Alamanou Monastery": null,
+ "Agios Georgios, Limassol": {
+  "title": "Agios Georgios, Limassol",
+  "qid": "Q4831311",
+  "coord": [
+   34.815,
+   32.89861111
+  ]
+ },
+ "Agios Ioannis Lampadistis Monastery": null,
+ "Agios Irakleidios Monastery": null,
+ "Agios Konstantinos, Limassol": null,
+ "Agios Mamas Monastery": null,
+ "Agios Mamas, Limassol": {
+  "title": "Agios Mamas, Limassol",
+  "qid": "Q516882",
+  "coord": [
+   34.85027778,
+   32.94805556
+  ]
+ },
+ "Agios Minas Monastery": null,
+ "Agios Neophytos Monastery": {
+  "title": "Agios Neophytos Monastery",
+  "qid": "Q11739828",
+  "coord": [
+   34.725,
+   32.6042
+  ]
+ },
+ "Agios Nikolaos tis Stegis": {
+  "title": "Church of St. Nicholas of the Roof",
+  "qid": "Q31841104",
+  "coord": [
+   34.97727,
+   32.8895
+  ]
+ },
+ "Agios Nikolaos ton Gaton": {
+  "title": "Cyprus cat",
+  "qid": "Q139257297",
+  "coord": null
+ },
+ "Agios Pavlos, Limassol": {
+  "title": "Agios Pavlos, Cyprus",
+  "qid": "Q4831300",
+  "coord": [
+   34.86361111,
+   33.04638889
+  ]
+ },
+ "Agios Philon": null,
+ "Aglandjia": {
+  "title": "Aglandjia",
+  "qid": "Q2542169",
+  "coord": [
+   35.14592,
+   33.390169
+  ]
+ },
+ "Aglantzia": {
+  "title": "Aglandjia",
+  "qid": "Q2542169",
+  "coord": [
+   35.14592,
+   33.390169
+  ]
+ },
+ "Agros": {
+  "title": "Agros",
+  "qid": "Q4694270",
+  "coord": null
+ },
+ "Agros, Cyprus": {
+  "title": "Agros, Cyprus",
+  "qid": "Q353854",
+  "coord": [
+   34.91666667,
+   33.01666667
+  ]
+ },
+ "Akamas": {
+  "title": "Akamas",
+  "qid": "Q2087483",
+  "coord": [
+   35.04,
+   32.32
+  ]
+ },
+ "Akanthou": {
+  "title": "Akanthou",
+  "qid": "Q2714727",
+  "coord": [
+   35.37416667,
+   33.75583333
+  ]
+ },
+ "Akrotiri Bay": {
+  "title": "Akrotiri Bay",
+  "qid": "Q2344091",
+  "coord": [
+   34.63333333,
+   33.08333333
+  ]
+ },
+ "Akrotiri Salt Lake": {
+  "title": "Limassol Salt Lake",
+  "qid": "Q60507",
+  "coord": [
+   34.61666667,
+   32.96666667
+  ]
+ },
+ "Akrotiri, Cyprus": null,
+ "Alona": {
+  "title": "Alona",
+  "qid": "Q4734354",
+  "coord": null
+ },
+ "Alona, Cyprus": {
+  "title": "Alona, Cyprus",
+  "qid": "Q4734356",
+  "coord": [
+   34.93277778,
+   33.04
+  ]
+ },
+ "Amathus": {
+  "title": "Amathus",
+  "qid": "Q2343313",
+  "coord": [
+   34.7125,
+   33.14166667
+  ]
+ },
+ "Amiantos": {
+  "title": "Amiantos",
+  "qid": "Q6377735",
+  "coord": [
+   34.91694444,
+   32.93583333
+  ]
+ },
+ "Andreas Papandreou Air Base": null,
+ "Anogyra": {
+  "title": "Anogyra",
+  "qid": "Q4769871",
+  "coord": [
+   34.73777778,
+   32.73388889
+  ]
+ },
+ "Antiphonitis": {
+  "title": "Antiphonitis",
+  "qid": "Q4775105",
+  "coord": [
+   35.32738056,
+   33.61923333
+  ]
+ },
+ "Antiphonitis Church": {
+  "title": "Antiphonitis",
+  "qid": "Q4775105",
+  "coord": [
+   35.32738056,
+   33.61923333
+  ]
+ },
+ "Aphendrika": null,
+ "Apostolos Andreas Monastery": {
+  "title": "Apostolos Andreas Monastery",
+  "qid": "Q2578745",
+  "coord": [
+   35.6593,
+   34.5738
+  ]
+ },
+ "Apostolos Varnavas Monastery": null,
+ "Apsinthiotissa Monastery": null,
+ "Apsiou": {
+  "title": "Apsiou",
+  "qid": "Q4782190",
+  "coord": [
+   34.7975,
+   33.01694444
+  ]
+ },
+ "Aradippou": {
+  "title": "Aradippou",
+  "qid": "Q2009604",
+  "coord": [
+   34.95277778,
+   33.59
+  ]
+ },
+ "Arakapas": {
+  "title": "Arakapas",
+  "qid": "Q4783805",
+  "coord": [
+   34.84416667,
+   33.11277778
+  ]
+ },
+ "Archangelos Michael Church, Pedoulas": null,
+ "Archbishop Makarios III Foundation": null,
+ "Arminou Dam": null,
+ "Arsos": {
+  "title": "Arsos",
+  "qid": "Q4796603",
+  "coord": null
+ },
+ "Arsos, Limassol": {
+  "title": "Arsos, Limassol",
+  "qid": "Q4796609",
+  "coord": [
+   34.84055556,
+   32.76916667
+  ]
+ },
+ "Artemis Trail": null,
+ "Asinou": {
+  "title": "Nikitari",
+  "qid": "Q4319691",
+  "coord": [
+   35.06666667,
+   32.98333333
+  ]
+ },
+ "Asprokremmos Dam": {
+  "title": "Asprokremmos Dam",
+  "qid": "Q4808219",
+  "coord": [
+   34.72,
+   32.55
+  ]
+ },
+ "Assia": {
+  "title": "Assia",
+  "qid": "Q2867153",
+  "coord": null
+ },
+ "Assia, Cyprus": {
+  "title": "Assia, Cyprus",
+  "qid": "Q4807166",
+  "coord": [
+   35.15916667,
+   33.61
+  ]
+ },
+ "Astromeritis–Zodeia crossing": null,
+ "Athalassa": null,
+ "Athalassa National Forest Park": null,
+ "Athienou": {
+  "title": "Athienou",
+  "qid": "Q570146",
+  "coord": [
+   35.06666667,
+   33.53333333
+  ]
+ },
+ "Avakas Gorge": null,
+ "Avgorou": {
+  "title": "Avgorou",
+  "qid": "Q3560533",
+  "coord": [
+   35.03555556,
+   33.83916667
+  ]
+ },
+ "Ayia Napa": {
+  "title": "Ayia Napa",
+  "qid": "Q393593",
+  "coord": [
+   34.98,
+   34
+  ]
+ },
+ "Ayia Napa Sea Caves": null,
+ "Ayios Georgios Alamanou": null,
+ "Ayios Herakleidios Monastery": null,
+ "Ayios Minas Monastery": null,
+ "Ayios Nikolaos tis Stegis": null,
+ "Ayios Philon": null,
+ "Baths of Aphrodite": null,
+ "Bedestan (Nicosia)": null,
+ "Bedesten (Nicosia)": null,
+ "Bellapais Abbey": {
+  "title": "Bellapais Abbey",
+  "qid": "Q3014390",
+  "coord": [
+   35.3066,
+   33.3547
+  ]
+ },
+ "Blue Lagoon (Cyprus)": null,
+ "Blue Lagoon, Akamas": null,
+ "Buffavento Castle": {
+  "title": "Buffavento Castle",
+  "qid": "Q301376",
+  "coord": [
+   35.2875,
+   33.41027778
+  ]
+ },
+ "Byzantine Museum (Nicosia)": null,
+ "Byzantine Museum, Nicosia": null,
+ "Büyük Han": {
+  "title": "Büyük Han",
+  "qid": "Q2332172",
+  "coord": [
+   35.1763,
+   33.3625
+  ]
+ },
+ "Caledonia Falls": null,
+ "Caledonia Waterfalls": {
+  "title": "Caledonia Waterfalls",
+  "qid": "Q85750095",
+  "coord": null
+ },
+ "Cape Apostolos Andreas": {
+  "title": "Cape Apostolos Andreas",
+  "qid": "Q1637084",
+  "coord": [
+   35.695,
+   34.58666667
+  ]
+ },
+ "Cape Arnauti": null,
+ "Cape Aspro": null,
+ "Cape Gata": {
+  "title": "Cape Gata",
+  "qid": "Q3564507",
+  "coord": [
+   34.565,
+   33.028
+  ]
+ },
+ "Cape Greco": {
+  "title": "Cape Greco",
+  "qid": "Q1672526",
+  "coord": [
+   35,
+   34.01666667
+  ]
+ },
+ "Cape Kiti": null,
+ "Cape Kormakitis": {
+  "title": "Cape Kormakitis",
+  "qid": "Q959369",
+  "coord": [
+   35.40527778,
+   32.92027778
+  ]
+ },
+ "Cape Pyla": null,
+ "Catacomb of Agia Solomoni": null,
+ "Cedar Valley": {
+  "title": "Cedar Valley",
+  "qid": "Q1052540",
+  "coord": null
+ },
+ "Cedar Valley (Cyprus)": {
+  "title": "Cedar Valley (Cyprus)",
+  "qid": "Q65040458",
+  "coord": [
+   35.031,
+   32.658
+  ]
+ },
+ "Chantara Waterfall": null,
+ "Chlorakas": {
+  "title": "Chloraka",
+  "qid": "Q5102908",
+  "coord": [
+   34.80111111,
+   32.40861111
+  ]
+ },
+ "Choirokoitia": {
+  "title": "Khirokitia",
+  "qid": "Q385086",
+  "coord": [
+   34.796725,
+   33.34371944
+  ]
+ },
+ "Choirokoitia (village)": {
+  "title": "Choirokoitia (village)",
+  "qid": "Q5104086",
+  "coord": [
+   34.79638889,
+   33.33638889
+  ]
+ },
+ "Chrysochou (river)": {
+  "title": "Chrysochou (river)",
+  "qid": "Q5114755",
+  "coord": [
+   35.05,
+   32.41666667
+  ]
+ },
+ "Chrysochou Bay": null,
+ "Chrysopolitissa Basilica": null,
+ "Chrysorrogiatissa Monastery": {
+  "title": "Chrysoroyiatissa Monastery",
+  "qid": "Q4301544",
+  "coord": [
+   34.9101,
+   32.6186
+  ]
+ },
+ "Chrysorroyiatissa Monastery": null,
+ "Church of Archangel Michael, Pedoulas": null,
+ "Church of Panagia tou Moutoulla": null,
+ "Church of Saint Lazarus, Larnaca": {
+  "title": "Church of Saint Lazarus, Larnaca",
+  "qid": "Q634112",
+  "coord": [
+   34.911495,
+   33.634793
+  ]
+ },
+ "Church of the Holy Cross, Pelendri": null,
+ "Church of the Transfiguration of the Saviour, Palaichori": null,
+ "Commandaria": {
+  "title": "Commandaria",
+  "qid": "Q1115080",
+  "coord": null
+ },
+ "Coral Bay (Cyprus)": null,
+ "Coral Bay, Cyprus": {
+  "title": "Coral Bay, Cyprus",
+  "qid": "Q5169445",
+  "coord": [
+   34.854,
+   32.3695
+  ]
+ },
+ "Cyprus Folk Art Museum": null,
+ "Cyprus Museum": {
+  "title": "Cyprus Museum",
+  "qid": "Q1148462",
+  "coord": [
+   35.17166667,
+   33.35527778
+  ]
+ },
+ "Cyprus Museum of Natural History": {
+  "title": "Cyprus Museum of Natural History",
+  "qid": "Q5200473",
+  "coord": null
+ },
+ "Cyprus Railway Museum": null,
+ "Cyprus University of Technology": {
+  "title": "Cyprus University of Technology",
+  "qid": "Q1518320",
+  "coord": [
+   34.67666667,
+   33.04416667
+  ]
+ },
+ "Cyprus Wine Museum": {
+  "title": "Erimi",
+  "qid": "Q5389081",
+  "coord": [
+   34.68,
+   32.92055556
+  ]
+ },
+ "Dali, Cyprus": {
+  "title": "Dali, Cyprus",
+  "qid": "Q2555453",
+  "coord": [
+   35.02111111,
+   33.42
+  ]
+ },
+ "Deneia": {
+  "title": "Deneia",
+  "qid": "Q5256884",
+  "coord": [
+   35.16611111,
+   33.14527778
+  ]
+ },
+ "Denia, Cyprus": null,
+ "Deryneia": {
+  "title": "Deryneia",
+  "qid": "Q777760",
+  "coord": [
+   35.05555556,
+   33.95694444
+  ]
+ },
+ "Dhekelia": {
+  "title": "Dhekelia Cantonment",
+  "qid": "Q9206745",
+  "coord": [
+   35.0174,
+   33.7734
+  ]
+ },
+ "Dhekelia Cantonment": {
+  "title": "Dhekelia Cantonment",
+  "qid": "Q9206745",
+  "coord": [
+   35.0174,
+   33.7734
+  ]
+ },
+ "Diarizos": null,
+ "Dikomo": {
+  "title": "Dikomo",
+  "qid": "Q3556406",
+  "coord": [
+   35.26722222,
+   33.325
+  ]
+ },
+ "Dipotamos Dam": null,
+ "Doros": {
+  "title": "Doros",
+  "qid": "Q5298206",
+  "coord": null
+ },
+ "Dromolaxia": {
+  "title": "Dromolaxia",
+  "qid": "Q5308294",
+  "coord": [
+   34.88333333,
+   33.58333333
+  ]
+ },
+ "Dromolaxia–Meneou": null,
+ "Drouseia": {
+  "title": "Dhrousha",
+  "qid": "Q5269806",
+  "coord": [
+   34.96138889,
+   32.3975
+  ]
+ },
+ "Edro III": null,
+ "Eliades Ethnographic Museum": null,
+ "Engomi (Nicosia)": null,
+ "Engomi, Nicosia": null,
+ "Enkomi": {
+  "title": "Enkomi",
+  "qid": "Q1343280",
+  "coord": [
+   35.15833333,
+   33.89111111
+  ]
+ },
+ "Episkopi Bay": {
+  "title": "Episkopi Bay",
+  "qid": "Q2665088",
+  "coord": [
+   34.63333333,
+   32.83333333
+  ]
+ },
+ "Episkopi Cantonment": {
+  "title": "Episkopi Cantonment",
+  "qid": "Q60527",
+  "coord": [
+   34.676,
+   32.8375
+  ]
+ },
+ "Episkopi, Limassol": {
+  "title": "Episkopi, Limassol",
+  "qid": "Q5383505",
+  "coord": [
+   34.67083333,
+   32.90194444
+  ]
+ },
+ "Ercan International Airport": {
+  "title": "Ercan International Airport",
+  "qid": "Q607230",
+  "coord": [
+   35.15972222,
+   33.5
+  ]
+ },
+ "Esentepe": {
+  "title": "Esentepe",
+  "qid": "Q6070208",
+  "coord": null
+ },
+ "Ethnographical Museum of Paphos": null,
+ "Evangelos Florakis Naval Base": {
+  "title": "Evangelos Florakis Naval Base",
+  "qid": "Q1898374",
+  "coord": [
+   34.725,
+   33.282
+  ]
+ },
+ "Evretou Dam": {
+  "title": "Evretou Dam",
+  "qid": "Q62343601",
+  "coord": [
+   34.96,
+   32.47
+  ]
+ },
+ "Evrychou": {
+  "title": "Evrychou",
+  "qid": "Q1382672",
+  "coord": [
+   35.03333333,
+   32.9
+  ]
+ },
+ "Ezousa": null,
+ "Famagusta": {
+  "title": "Famagusta",
+  "qid": "Q193190",
+  "coord": [
+   35.125,
+   33.94166667
+  ]
+ },
+ "Famagusta Bay": {
+  "title": "Famagusta Bay",
+  "qid": "Q2914958",
+  "coord": [
+   35.16666667,
+   34
+  ]
+ },
+ "Famagusta Gate": {
+  "title": "Famagusta Gate",
+  "qid": "Q6046232",
+  "coord": [
+   35.1743,
+   33.3712
+  ]
+ },
+ "Fig Tree Bay": {
+  "title": "Fig Tree Bay",
+  "qid": "Q15217662",
+  "coord": [
+   35.0128,
+   34.0589
+  ]
+ },
+ "Fikardou": {
+  "title": "Fikardou",
+  "qid": "Q5448228",
+  "coord": [
+   34.95888889,
+   33.17111111
+  ]
+ },
+ "Finikoudes": null,
+ "Foini": {
+  "title": "Foini",
+  "qid": "Q353925",
+  "coord": [
+   34.88333333,
+   32.83333333
+  ]
+ },
+ "Foinikoudes": null,
+ "Frenaros": {
+  "title": "Frenaros",
+  "qid": "Q1455222",
+  "coord": [
+   35.04083333,
+   33.91916667
+  ]
+ },
+ "Fyti": {
+  "title": "Fyti",
+  "qid": "Q7186469",
+  "coord": [
+   34.92888889,
+   32.54472222
+  ]
+ },
+ "Galata, Cyprus": {
+  "title": "Galata, Cyprus",
+  "qid": "Q5518003",
+  "coord": null
+ },
+ "Galateia": {
+  "title": "Galateia",
+  "qid": "Q4818481",
+  "coord": [
+   35.42222222,
+   34.07222222
+  ]
+ },
+ "Galateia, Cyprus": null,
+ "Garyllis": null,
+ "Gerasa": {
+  "title": "Jerash",
+  "qid": "Q31565",
+  "coord": [
+   32.28055556,
+   35.89722222
+  ]
+ },
+ "Germasogeia": {
+  "title": "Germasogeia",
+  "qid": "Q349340",
+  "coord": [
+   34.71805556,
+   33.08555556
+  ]
+ },
+ "Germasogeia (river)": null,
+ "Germasogeia Dam": null,
+ "Geroskipou": {
+  "title": "Geroskipou",
+  "qid": "Q588760",
+  "coord": [
+   34.76666667,
+   32.46666667
+  ]
+ },
+ "Gialias": {
+  "title": "Gialias",
+  "qid": "Q2059947",
+  "coord": [
+   35.16666667,
+   33.91666667
+  ]
+ },
+ "Hala Sultan Tekke": {
+  "title": "Hala Sultan Tekke",
+  "qid": "Q1570185",
+  "coord": [
+   34.885277,
+   33.610013
+  ]
+ },
+ "Hellenic Force in Cyprus": {
+  "title": "Hellenic Force in Cyprus",
+  "qid": "Q3556873",
+  "coord": null
+ },
+ "House of Hadjigeorgakis Kornesios": null,
+ "Idalion": {
+  "title": "Idalion",
+  "qid": "Q1656624",
+  "coord": [
+   35.0158,
+   33.423
+  ]
+ },
+ "Idalium": {
+  "title": "Idalion",
+  "qid": "Q1656624",
+  "coord": [
+   35.0158,
+   33.423
+  ]
+ },
+ "Ineia": {
+  "title": "Inia, Paphos",
+  "qid": "Q11712531",
+  "coord": [
+   34.95527778,
+   32.39361111
+  ]
+ },
+ "Kaimakli": {
+  "title": "Kaimakli",
+  "qid": "Q3561608",
+  "coord": [
+   35.18916667,
+   33.38361111
+  ]
+ },
+ "Kakopetria": {
+  "title": "Kakopetria",
+  "qid": "Q1308220",
+  "coord": [
+   34.98333333,
+   32.9
+  ]
+ },
+ "Kalavasos": {
+  "title": "Kalavasos",
+  "qid": "Q1722060",
+  "coord": [
+   34.77194444,
+   33.29583333
+  ]
+ },
+ "Kalavasos Dam": null,
+ "Kalavasos-Tenta": {
+  "title": "Tenta, Cyprus",
+  "qid": "Q1404714",
+  "coord": [
+   34.7525,
+   33.30305556
+  ]
+ },
+ "Kalo Chorio, Limassol": {
+  "title": "Kalo Chorio, Limassol",
+  "qid": "Q11733885",
+  "coord": [
+   34.85,
+   33.03194444
+  ]
+ },
+ "Kalopanagiotis": {
+  "title": "Kalopanagiotis",
+  "qid": "Q6354269",
+  "coord": [
+   34.99194444,
+   32.82916667
+  ]
+ },
+ "Kamares Aqueduct": {
+  "title": "Kamares Aqueduct",
+  "qid": "Q2102612",
+  "coord": [
+   34.912131,
+   33.598729
+  ]
+ },
+ "Kannaviou Dam": {
+  "title": "Kannaviou Dam",
+  "qid": "Q62086295",
+  "coord": null
+ },
+ "Kantara Castle": {
+  "title": "Kantara Castle",
+  "qid": "Q1271457",
+  "coord": [
+   35.4064,
+   33.9233
+  ]
+ },
+ "Kapileio": {
+  "title": "Kapilio",
+  "qid": "Q6366663",
+  "coord": [
+   34.8325,
+   32.95833333
+  ]
+ },
+ "Karavas": {
+  "title": "Karavas",
+  "qid": "Q2560200",
+  "coord": [
+   35.34722222,
+   33.20777778
+  ]
+ },
+ "Karavostasi": {
+  "title": "Karavostasi",
+  "qid": "Q611054",
+  "coord": [
+   35.13638889,
+   32.83388889
+  ]
+ },
+ "Karkotis": {
+  "title": "Karkotis",
+  "qid": "Q65040318",
+  "coord": [
+   35.15818,
+   32.86585
+  ]
+ },
+ "Karpass Peninsula": {
+  "title": "Karpas Peninsula",
+  "qid": "Q1418724",
+  "coord": [
+   35.527756,
+   34.277344
+  ]
+ },
+ "Karyotis": null,
+ "Kathikas": {
+  "title": "Kathikas",
+  "qid": "Q6376621",
+  "coord": [
+   34.9125,
+   32.42555556
+  ]
+ },
+ "Kato Drys": {
+  "title": "Kato Drys",
+  "qid": "Q6377739",
+  "coord": [
+   34.85083333,
+   33.30416667
+  ]
+ },
+ "Kato Polemidia": {
+  "title": "Kato Polemidia",
+  "qid": "Q2423938",
+  "coord": [
+   34.69305556,
+   32.99916667
+  ]
+ },
+ "Kato Pyrgos": {
+  "title": "Kato Pyrgos",
+  "qid": "Q22988437",
+  "coord": [
+   35.18111111,
+   32.68555556
+  ]
+ },
+ "Khirokitia": {
+  "title": "Khirokitia",
+  "qid": "Q385086",
+  "coord": [
+   34.796725,
+   33.34371944
+  ]
+ },
+ "Kionia": null,
+ "Kiti, Cyprus": {
+  "title": "Kiti, Cyprus",
+  "qid": "Q6418213",
+  "coord": [
+   34.84722222,
+   33.57194444
+  ]
+ },
+ "Kition": {
+  "title": "Kition",
+  "qid": "Q1743884",
+  "coord": [
+   34.9233,
+   33.6305
+  ]
+ },
+ "Koilani": {
+  "title": "Koilani",
+  "qid": "Q6426287",
+  "coord": [
+   34.84472222,
+   32.86027778
+  ]
+ },
+ "Kokkina": {
+  "title": "Kokkina",
+  "qid": "Q202360",
+  "coord": [
+   35.17916667,
+   32.61166667
+  ]
+ },
+ "Kokkinochoria": null,
+ "Kolossi": {
+  "title": "Kolossi",
+  "qid": "Q3353547",
+  "coord": [
+   34.67055556,
+   32.93361111
+  ]
+ },
+ "Kolossi Castle": {
+  "title": "Kolossi Castle",
+  "qid": "Q1584818",
+  "coord": [
+   34.665273,
+   32.933957
+  ]
+ },
+ "Koma tou Gialou": {
+  "title": "Koma tou Gialou",
+  "qid": "Q11741419",
+  "coord": [
+   35.42694444,
+   34.12916667
+  ]
+ },
+ "Komi Kebir": {
+  "title": "Komi Kebir",
+  "qid": "Q4818935",
+  "coord": [
+   35.41,
+   33.99694444
+  ]
+ },
+ "Konnos Bay": null,
+ "Konnos Beach": null,
+ "Kormakitis": {
+  "title": "Kormakitis",
+  "qid": "Q578431",
+  "coord": [
+   35.34277778,
+   33.01083333
+  ]
+ },
+ "Kornos": {
+  "title": "Kornos",
+  "qid": "Q6432452",
+  "coord": null
+ },
+ "Kouklia": {
+  "title": "Kouklia",
+  "qid": "Q930838",
+  "coord": [
+   34.707352,
+   32.573355
+  ]
+ },
+ "Kouklia, Paphos": null,
+ "Kourion": {
+  "title": "Kourion",
+  "qid": "Q1785592",
+  "coord": [
+   34.6642,
+   32.8877
+  ]
+ },
+ "Kourion Beach": null,
+ "Kouris": null,
+ "Kouris Dam": {
+  "title": "Kouris Dam",
+  "qid": "Q62511184",
+  "coord": [
+   34.72777778,
+   32.91805556
+  ]
+ },
+ "Krasochoria": null,
+ "Kryos (river)": null,
+ "Kryos Potamos": null,
+ "Kykkos Monastery": {
+  "title": "Kykkos Monastery",
+  "qid": "Q225373",
+  "coord": [
+   34.984,
+   32.741
+  ]
+ },
+ "Kyparissovouno": {
+  "title": "Mount Selvili",
+  "qid": "Q6578056",
+  "coord": [
+   35.31944444,
+   33.16138889
+  ]
+ },
+ "Kyperounta": {
+  "title": "Kyperounta",
+  "qid": "Q3499503",
+  "coord": [
+   34.94138889,
+   32.96916667
+  ]
+ },
+ "Kyrenia": {
+  "title": "Kyrenia",
+  "qid": "Q206760",
+  "coord": [
+   35.34027778,
+   33.31916667
+  ]
+ },
+ "Kyrenia Castle": {
+  "title": "Kyrenia Castle",
+  "qid": "Q1408931",
+  "coord": [
+   35.34138889,
+   33.32222222
+  ]
+ },
+ "Kyrenia Gate": {
+  "title": "Kyrenia Gate",
+  "qid": "Q6452341",
+  "coord": [
+   35.18138889,
+   33.36166667
+  ]
+ },
+ "Kyrenia Mountains": {
+  "title": "Kyrenia Mountains",
+  "qid": "Q909107",
+  "coord": [
+   35.283,
+   33.534
+  ]
+ },
+ "Kythrea": {
+  "title": "Kythrea",
+  "qid": "Q1795203",
+  "coord": [
+   35.25,
+   33.48333333
+  ]
+ },
+ "Lady's Mile": null,
+ "Lady's Mile Beach": null,
+ "Lakatamia": {
+  "title": "Lakatamia",
+  "qid": "Q349503",
+  "coord": [
+   35.11666667,
+   33.31666667
+  ]
+ },
+ "Lala Mustafa Pasha Mosque": {
+  "title": "Lala Mustafa Pasha Mosque",
+  "qid": "Q2047700",
+  "coord": [
+   35.1249,
+   33.94268
+  ]
+ },
+ "Lambousa": {
+  "title": "Lapithos",
+  "qid": "Q1805833",
+  "coord": [
+   35.33666667,
+   33.17416667
+  ]
+ },
+ "Laneia": {
+  "title": "Laneia",
+  "qid": "Q6485486",
+  "coord": [
+   34.82444444,
+   32.92083333
+  ]
+ },
+ "Laona": {
+  "title": "Laona",
+  "qid": "Q358933",
+  "coord": null
+ },
+ "Lapithos": {
+  "title": "Lapithos",
+  "qid": "Q1805833",
+  "coord": [
+   35.33666667,
+   33.17416667
+  ]
+ },
+ "Lara Bay": null,
+ "Lara Beach": null,
+ "Larnaca": {
+  "title": "Larnaca",
+  "qid": "Q171882",
+  "coord": [
+   34.91666667,
+   33.63333333
+  ]
+ },
+ "Larnaca Archaeological Museum": null,
+ "Larnaca Bay": null,
+ "Larnaca Castle": {
+  "title": "Larnaca Castle",
+  "qid": "Q580797",
+  "coord": null
+ },
+ "Larnaca District Archaeological Museum": {
+  "title": "Larnaca District Archaeological Museum",
+  "qid": "Q6489690",
+  "coord": [
+   34.9191,
+   33.6334
+  ]
+ },
+ "Larnaca International Airport": {
+  "title": "Larnaca International Airport",
+  "qid": "Q654636",
+  "coord": [
+   34.87888889,
+   33.63027778
+  ]
+ },
+ "Larnaca Municipal Museum of Natural History": null,
+ "Larnaca Port": null,
+ "Larnaca Salt Lake": {
+  "title": "Larnaca Salt Lake",
+  "qid": "Q2915622",
+  "coord": [
+   34.9,
+   33.61666667
+  ]
+ },
+ "Latchi": {
+  "title": "Latchi",
+  "qid": "Q4255030",
+  "coord": [
+   35.03805556,
+   32.39361111
+  ]
+ },
+ "Latsi": {
+  "title": "Latchi",
+  "qid": "Q4255030",
+  "coord": [
+   35.03805556,
+   32.39361111
+  ]
+ },
+ "Latsia": {
+  "title": "Latsia",
+  "qid": "Q2430447",
+  "coord": [
+   35.1,
+   33.36666667
+  ]
+ },
+ "Ledra Palace": {
+  "title": "Ledra Palace Hotel",
+  "qid": "Q6512744",
+  "coord": [
+   35.1779,
+   33.3547
+  ]
+ },
+ "Ledra Palace Hotel": {
+  "title": "Ledra Palace Hotel",
+  "qid": "Q6512744",
+  "coord": [
+   35.1779,
+   33.3547
+  ]
+ },
+ "Ledra Street": {
+  "title": "Ledra Street",
+  "qid": "Q257937",
+  "coord": [
+   35.17444444,
+   33.36138889
+  ]
+ },
+ "Lefka": {
+  "title": "Lefka",
+  "qid": "Q967211",
+  "coord": [
+   35.11333333,
+   32.85111111
+  ]
+ },
+ "Lefkara": {
+  "title": "Lefkara",
+  "qid": "Q56479970",
+  "coord": null
+ },
+ "Lefka–Aplici crossing": null,
+ "Lefkoniko": {
+  "title": "Lefkoniko",
+  "qid": "Q934563",
+  "coord": [
+   35.26,
+   33.73166667
+  ]
+ },
+ "Lemba, Cyprus": null,
+ "Lempa": {
+  "title": "Lempa",
+  "qid": "Q16872041",
+  "coord": null
+ },
+ "Leonarisso": {
+  "title": "Leonarisso",
+  "qid": "Q685323",
+  "coord": [
+   35.46972222,
+   34.13861111
+  ]
+ },
+ "Leventis Municipal Museum": null,
+ "Leventis Municipal Museum of Nicosia": {
+  "title": "Leventis Municipal Museum of Nicosia",
+  "qid": "Q6535231",
+  "coord": [
+   35.1706,
+   33.3617
+  ]
+ },
+ "Limassol": {
+  "title": "Limassol",
+  "qid": "Q185632",
+  "coord": [
+   34.67472222,
+   33.04416667
+  ]
+ },
+ "Limassol Archaeological Museum": null,
+ "Limassol Castle": {
+  "title": "Limassol Castle",
+  "qid": "Q2247315",
+  "coord": null
+ },
+ "Limassol District Archaeological Museum": null,
+ "Limassol Marina": null,
+ "Limassol Port": {
+  "title": "Port of Limassol",
+  "qid": "Q7231174",
+  "coord": [
+   34.65,
+   33.01666667
+  ]
+ },
+ "Limassol Salt Lake": {
+  "title": "Limassol Salt Lake",
+  "qid": "Q60507",
+  "coord": [
+   34.61666667,
+   32.96666667
+  ]
+ },
+ "Limnatis": {
+  "title": "Limnatis",
+  "qid": "Q6549735",
+  "coord": null
+ },
+ "Limnatis (river)": null,
+ "Limnitis–Kato Pyrgos crossing": null,
+ "Liopetri": {
+  "title": "Liopetri",
+  "qid": "Q546060",
+  "coord": [
+   35.00944444,
+   33.89277778
+  ]
+ },
+ "Lofou": {
+  "title": "Lofou",
+  "qid": "Q3557686",
+  "coord": [
+   34.81583333,
+   32.87527778
+  ]
+ },
+ "Louroujina": {
+  "title": "Louroujina",
+  "qid": "Q4825770",
+  "coord": [
+   35.00916667,
+   33.46472222
+  ]
+ },
+ "Louvaras": {
+  "title": "Louvaras",
+  "qid": "Q6689879",
+  "coord": [
+   34.83333333,
+   33.05
+  ]
+ },
+ "Lurucina": {
+  "title": "Louroujina",
+  "qid": "Q4825770",
+  "coord": [
+   35.00916667,
+   33.46472222
+  ]
+ },
+ "Lysi": {
+  "title": "Lysi",
+  "qid": "Q2626640",
+  "coord": [
+   35.10527778,
+   33.68111111
+  ]
+ },
+ "Lythrodontas": {
+  "title": "Lythrodontas",
+  "qid": "Q6710344",
+  "coord": [
+   34.94972222,
+   33.29611111
+  ]
+ },
+ "MS Zenobia": {
+  "title": "MS Zenobia",
+  "qid": "Q2603065",
+  "coord": [
+   34.8894,
+   33.6508
+  ]
+ },
+ "Maa Palaeokastro": {
+  "title": "Maa Palaeokastro",
+  "qid": "Q122722319",
+  "coord": null
+ },
+ "Maa-Palaeokastro": null,
+ "Machairas Monastery": {
+  "title": "Machairas Monastery",
+  "qid": "Q6723383",
+  "coord": [
+   34.9406,
+   33.1909
+  ]
+ },
+ "Mackenzie Beach": null,
+ "Madari": {
+  "title": "Madari",
+  "qid": "Q139964200",
+  "coord": null
+ },
+ "Makedonitissa Tomb": {
+  "title": "Makedonitissa Tomb",
+  "qid": "Q26252446",
+  "coord": [
+   35.15416667,
+   33.30805556
+  ]
+ },
+ "Makronissos Beach": {
+  "title": "Ayia Napa",
+  "qid": "Q393593",
+  "coord": [
+   34.98,
+   34
+  ]
+ },
+ "Marathasa": {
+  "title": "Troodos Mountains",
+  "qid": "Q466628",
+  "coord": [
+   34.91666667,
+   32.83333333
+  ]
+ },
+ "Mazotos": {
+  "title": "Mazotos",
+  "qid": "Q6798641",
+  "coord": [
+   34.80222222,
+   33.49
+  ]
+ },
+ "Mesaoria": {
+  "title": "Mesaoria",
+  "qid": "Q370426",
+  "coord": [
+   35.16666667,
+   33.66666667
+  ]
+ },
+ "Metamorfosis tou Sotiros, Palaichori": null,
+ "Millomeris Waterfall": null,
+ "Mitsero": {
+  "title": "Mitsero",
+  "qid": "Q6882951",
+  "coord": [
+   35.04222222,
+   33.12694444
+  ]
+ },
+ "Mitsero Red Lake": null,
+ "Monagri": {
+  "title": "Monagri",
+  "qid": "Q6897914",
+  "coord": [
+   34.80916667,
+   32.91055556
+  ]
+ },
+ "Monastery of Agios Irakleidios": null,
+ "Monastery of Saint Barnabas": {
+  "title": "Monastery of Saint Barnabas",
+  "qid": "Q16677642",
+  "coord": [
+   35.17478,
+   33.88041
+  ]
+ },
+ "Monastery of Saint John Lampadistis": null,
+ "Monastery of St. Mamas, Morphou": null,
+ "Morphou": {
+  "title": "Morphou",
+  "qid": "Q830638",
+  "coord": [
+   35.19805556,
+   32.99388889
+  ]
+ },
+ "Morphou Bay": {
+  "title": "Morphou Bay",
+  "qid": "Q2587514",
+  "coord": [
+   35.18333333,
+   32.83333333
+  ]
+ },
+ "Mount Kionia": null,
+ "Mount Olympus (Cyprus)": {
+  "title": "Mount Olympus (Cyprus)",
+  "qid": "Q819979",
+  "coord": [
+   34.93638889,
+   32.86333333
+  ]
+ },
+ "Moutoullas": {
+  "title": "Moutoullas",
+  "qid": "Q691096",
+  "coord": [
+   34.98333333,
+   32.81666667
+  ]
+ },
+ "Neo Chorio": {
+  "title": "Neo Chorio",
+  "qid": "Q26270013",
+  "coord": null
+ },
+ "Neo Chorio, Paphos": {
+  "title": "Neo Chorio, Paphos",
+  "qid": "Q18639579",
+  "coord": [
+   35.02527778,
+   32.36472222
+  ]
+ },
+ "Nicosia": {
+  "title": "Nicosia",
+  "qid": "Q3856",
+  "coord": [
+   35.1725,
+   33.365
+  ]
+ },
+ "Nicosia International Airport": {
+  "title": "Nicosia International Airport",
+  "qid": "Q1432185",
+  "coord": [
+   35.15,
+   33.27722222
+  ]
+ },
+ "Nissi Beach": {
+  "title": "Nissi Beach",
+  "qid": "Q7041122",
+  "coord": [
+   34.988,
+   33.969
+  ]
+ },
+ "Omodos": {
+  "title": "Omodos",
+  "qid": "Q2699026",
+  "coord": [
+   34.84805556,
+   32.80833333
+  ]
+ },
+ "Ormideia": {
+  "title": "Ormideia",
+  "qid": "Q81570",
+  "coord": [
+   34.9925,
+   33.78027778
+  ]
+ },
+ "Oroklini": {
+  "title": "Oroklini",
+  "qid": "Q7103757",
+  "coord": [
+   34.98277778,
+   33.65444444
+  ]
+ },
+ "Oroklini Lake": null,
+ "Othello Castle": {
+  "title": "Othello Castle",
+  "qid": "Q7108569",
+  "coord": null
+ },
+ "Ovgos": null,
+ "Pachna": {
+  "title": "Pachna",
+  "qid": "Q3557407",
+  "coord": [
+   34.77833333,
+   32.79305556
+  ]
+ },
+ "Pachyammos": {
+  "title": "Pachyammos",
+  "qid": "Q7122083",
+  "coord": [
+   35.17166667,
+   32.58333333
+  ]
+ },
+ "Palaepaphos": {
+  "title": "Paphos (ancient city-state)",
+  "qid": "Q55339028",
+  "coord": null
+ },
+ "Palaichori": {
+  "title": "Palaichori",
+  "qid": "Q2066053",
+  "coord": [
+   34.92277778,
+   33.095
+  ]
+ },
+ "Palaichori Oreinis": {
+  "title": "Palaichori Oreinis",
+  "qid": "Q47318147",
+  "coord": [
+   34.92194444,
+   33.09388889
+  ]
+ },
+ "Panagia Amasgou Monastery": null,
+ "Panagia Angeloktisti": null,
+ "Panagia Apsinthiotissa": {
+  "title": "Panagia Apsinthiotissa",
+  "qid": "Q7129818",
+  "coord": [
+   35.283333,
+   33.3875
+  ]
+ },
+ "Panagia Chrysospiliotissa": null,
+ "Panagia Forviotissa": null,
+ "Panagia Kanakaria": null,
+ "Panagia Phaneromeni Church, Nicosia": null,
+ "Panagia Podithou": null,
+ "Panagia tou Araka": {
+  "title": "Panagia tou Araka",
+  "qid": "Q12881190",
+  "coord": [
+   34.96545556,
+   33.00713889
+  ]
+ },
+ "Panagia tou Arakos": null,
+ "Panagia tou Moutoulla": null,
+ "Panagia tou Sinti": null,
+ "Panagia tou Sinti Monastery": {
+  "title": "Panagia tou Sinti Monastery",
+  "qid": "Q7129821",
+  "coord": [
+   34.8365,
+   32.639
+  ]
+ },
+ "Pano Deftera": {
+  "title": "Pano Deftera",
+  "qid": "Q11802699",
+  "coord": [
+   35.08055556,
+   33.26611111
+  ]
+ },
+ "Pano Lefkara": {
+  "title": "Pano Lefkara",
+  "qid": "Q2626623",
+  "coord": [
+   34.86666667,
+   33.30694444
+  ]
+ },
+ "Pano Panagia": {
+  "title": "Pano Panagia",
+  "qid": "Q4343821",
+  "coord": null
+ },
+ "Pano Platres": {
+  "title": "Platres",
+  "qid": "Q12883498",
+  "coord": [
+   34.88694444,
+   32.86277778
+  ]
+ },
+ "Pano Pyrgos": {
+  "title": "Pano Pyrgos",
+  "qid": "Q47318217",
+  "coord": [
+   35.15416667,
+   32.68166667
+  ]
+ },
+ "Paphos": {
+  "title": "Paphos",
+  "qid": "Q180918",
+  "coord": [
+   34.76666667,
+   32.41666667
+  ]
+ },
+ "Paphos Archaeological Museum": {
+  "title": "Paphos Archaeological Museum",
+  "qid": "Q3329448",
+  "coord": [
+   34.7716,
+   32.4302
+  ]
+ },
+ "Paphos Archaeological Park": {
+  "title": "Nea Paphos (ancient city)",
+  "qid": "Q12065255",
+  "coord": [
+   34.76,
+   32.407
+  ]
+ },
+ "Paphos Castle": {
+  "title": "Paphos Castle",
+  "qid": "Q2505824",
+  "coord": null
+ },
+ "Paphos District Archaeological Museum": null,
+ "Paphos Forest": {
+  "title": "Paphos Forest",
+  "qid": "Q24913392",
+  "coord": [
+   35.03333333,
+   32.63333333
+  ]
+ },
+ "Paphos Gate": {
+  "title": "Paphos Gate",
+  "qid": "Q6024651",
+  "coord": [
+   35.176821,
+   33.357296
+  ]
+ },
+ "Paphos International Airport": {
+  "title": "Paphos International Airport",
+  "qid": "Q1050707",
+  "coord": [
+   34.71833333,
+   32.485
+  ]
+ },
+ "Paphos Lighthouse": {
+  "title": "Paphos Lighthouse",
+  "qid": "Q18922689",
+  "coord": [
+   34.7606,
+   32.4063
+  ]
+ },
+ "Papoutsa": null,
+ "Paralimni": {
+  "title": "Paralimni",
+  "qid": "Q954174",
+  "coord": [
+   35.03333333,
+   33.98333333
+  ]
+ },
+ "Paralimni Lake": null,
+ "Pediaios": {
+  "title": "Pedieos",
+  "qid": "Q905376",
+  "coord": [
+   35.16666667,
+   33.91666667
+  ]
+ },
+ "Pedieos": {
+  "title": "Pedieos",
+  "qid": "Q905376",
+  "coord": [
+   35.16666667,
+   33.91666667
+  ]
+ },
+ "Pedoulas": {
+  "title": "Pedoulas",
+  "qid": "Q984814",
+  "coord": [
+   34.9675,
+   32.82861111
+  ]
+ },
+ "Pelendri": {
+  "title": "Pelendri",
+  "qid": "Q3561641",
+  "coord": [
+   34.89583333,
+   32.965
+  ]
+ },
+ "Pentaschoinos": null,
+ "Pergamos crossing": null,
+ "Peristerona, Nicosia": null,
+ "Persephone Trail": null,
+ "Pervolia": {
+  "title": "Pervolia",
+  "qid": "Q7168940",
+  "coord": [
+   34.83083333,
+   33.57833333
+  ]
+ },
+ "Petra tou Romiou": {
+  "title": "Petra tou Romiou",
+  "qid": "Q2061165",
+  "coord": [
+   34.663517,
+   32.62697
+  ]
+ },
+ "Peyia": {
+  "title": "Pegeia",
+  "qid": "Q2538717",
+  "coord": [
+   34.88333333,
+   32.38333333
+  ]
+ },
+ "Phaneromeni Church": null,
+ "Pierides Museum": {
+  "title": "Pierides Museum",
+  "qid": "Q7191889",
+  "coord": [
+   34.9161,
+   33.6363
+  ]
+ },
+ "Pissouri": {
+  "title": "Pissouri",
+  "qid": "Q1985470",
+  "coord": [
+   34.66666667,
+   32.7
+  ]
+ },
+ "Pitsilia": {
+  "title": "Pitsilia",
+  "qid": "Q15643114",
+  "coord": null
+ },
+ "Platania picnic site": null,
+ "Platanistasa": {
+  "title": "Platanistasa",
+  "qid": "Q7202162",
+  "coord": [
+   34.94638889,
+   33.04472222
+  ]
+ },
+ "Platres": {
+  "title": "Platres",
+  "qid": "Q12883498",
+  "coord": [
+   34.88694444,
+   32.86277778
+  ]
+ },
+ "Polis Chrysochous": {
+  "title": "Polis, Cyprus",
+  "qid": "Q2626631",
+  "coord": [
+   35.03333333,
+   32.43333333
+  ]
+ },
+ "Polis, Cyprus": {
+  "title": "Polis, Cyprus",
+  "qid": "Q2626631",
+  "coord": [
+   35.03333333,
+   32.43333333
+  ]
+ },
+ "Pomos": {
+  "title": "Pomos",
+  "qid": "Q4818415",
+  "coord": [
+   35.15972222,
+   32.545
+  ]
+ },
+ "Port of Larnaca": null,
+ "Port of Limassol": {
+  "title": "Port of Limassol",
+  "qid": "Q7231174",
+  "coord": [
+   34.65,
+   33.01666667
+  ]
+ },
+ "Prodromos": {
+  "title": "Prodromos",
+  "qid": "Q4379962",
+  "coord": null
+ },
+ "Prodromos, Cyprus": {
+  "title": "Prodromos, Cyprus",
+  "qid": "Q843172",
+  "coord": [
+   34.94833333,
+   32.82944444
+  ]
+ },
+ "Protaras": {
+  "title": "Protaras",
+  "qid": "Q2113430",
+  "coord": [
+   35.015,
+   34.05416667
+  ]
+ },
+ "Pyla": {
+  "title": "Pyla",
+  "qid": "Q1968566",
+  "coord": [
+   35.01388889,
+   33.6925
+  ]
+ },
+ "Pyrga": {
+  "title": "Pyrga",
+  "qid": "Q7263472",
+  "coord": null
+ },
+ "Pyrga, Larnaca": {
+  "title": "Pyrga, Larnaca",
+  "qid": "Q7263474",
+  "coord": [
+   34.92527778,
+   33.43305556
+  ]
+ },
+ "RAF Akrotiri": {
+  "title": "RAF Akrotiri",
+  "qid": "Q60509",
+  "coord": [
+   34.59027778,
+   32.98777778
+  ]
+ },
+ "Rizoelia National Forest Park": null,
+ "Rizokarpaso": {
+  "title": "Rizokarpaso",
+  "qid": "Q1190325",
+  "coord": [
+   35.59861111,
+   34.38055556
+  ]
+ },
+ "Saint Hilarion Castle": {
+  "title": "Saint Hilarion Castle",
+  "qid": "Q2302532",
+  "coord": null
+ },
+ "Saint John's Cathedral, Nicosia": null,
+ "Saint Mamas Monastery": {
+  "title": "Monastery of Saint Mamas",
+  "qid": "Q97516122",
+  "coord": null
+ },
+ "Saint Neophytos Monastery": null,
+ "Saint Nicholas of the Cats Monastery": null,
+ "Salamis, Cyprus": {
+  "title": "Salamis, Cyprus",
+  "qid": "Q767089",
+  "coord": [
+   35.18333333,
+   33.9
+  ]
+ },
+ "Sanctuary of Aphrodite Paphia": {
+  "title": "Sanctuary of Aphrodite Paphia",
+  "qid": "Q53556453",
+  "coord": [
+   34.7075,
+   32.57416667
+  ]
+ },
+ "Sanctuary of Apollo Hylates": null,
+ "Selimiye Mosque, Nicosia": {
+  "title": "Selimiye Mosque, Nicosia",
+  "qid": "Q1476251",
+  "coord": [
+   35.1765,
+   33.3645
+  ]
+ },
+ "Serrachis": null,
+ "Setrachos": null,
+ "Silikou": {
+  "title": "Silikou",
+  "qid": "Q7515072",
+  "coord": [
+   34.83222222,
+   32.88888889
+  ]
+ },
+ "Solea": {
+  "title": "Solea",
+  "qid": "Q537589",
+  "coord": null
+ },
+ "Soli, Cyprus": {
+  "title": "Soli, Cyprus",
+  "qid": "Q1757296",
+  "coord": [
+   35.14,
+   32.811
+  ]
+ },
+ "Sotira, Famagusta": {
+  "title": "Sotira, Famagusta",
+  "qid": "Q1014266",
+  "coord": [
+   35.02666667,
+   33.95027778
+  ]
+ },
+ "St. Barnabas Monastery": null,
+ "St. Hilarion Castle": {
+  "title": "Saint Hilarion Castle",
+  "qid": "Q2302532",
+  "coord": null
+ },
+ "St. John's Cathedral, Nicosia": {
+  "title": "St. John's Cathedral, Nicosia",
+  "qid": "Q9339030",
+  "coord": [
+   35.172,
+   33.367
+  ]
+ },
+ "Stavros tis Psokas": {
+  "title": "Stavros tis Psokas",
+  "qid": "Q7604870",
+  "coord": [
+   35.05,
+   32.41666667
+  ]
+ },
+ "Stavros tis Psokas (river)": null,
+ "Stavros tou Agiasmati": null,
+ "Stavros tou Ayiasmati": null,
+ "Stavrovouni Monastery": {
+  "title": "Stavrovouni Monastery",
+  "qid": "Q2426066",
+  "coord": [
+   34.885875,
+   33.435499
+  ]
+ },
+ "Stroumpi": {
+  "title": "Stroumpi",
+  "qid": "Q2333477",
+  "coord": [
+   34.88277778,
+   32.48194444
+  ]
+ },
+ "Strovilia crossing": null,
+ "Strovolos": {
+  "title": "Strovolos",
+  "qid": "Q668370",
+  "coord": [
+   35.14400155,
+   33.34357103
+  ]
+ },
+ "Tamassos": {
+  "title": "Tamassos",
+  "qid": "Q1720688",
+  "coord": [
+   35.035,
+   33.25
+  ]
+ },
+ "Tenta (archaeological site)": null,
+ "Thalassa Municipal Museum": null,
+ "Thalassa Museum": null,
+ "Throni (Kykkos)": null,
+ "Throni tis Panagias": null,
+ "Tillyria": null,
+ "Timiou Stavrou Church, Pelendri": null,
+ "Tochni": {
+  "title": "Tochni",
+  "qid": "Q2070422",
+  "coord": [
+   34.78055556,
+   33.32333333
+  ]
+ },
+ "Tombs of the Kings (Paphos)": {
+  "title": "Tombs of the Kings (Paphos)",
+  "qid": "Q1796353",
+  "coord": [
+   34.775,
+   32.40694444
+  ]
+ },
+ "Tremithos": null,
+ "Tremithos (river)": null,
+ "Trikomo": {
+  "title": "Trikomo",
+  "qid": "Q7841960",
+  "coord": null
+ },
+ "Trikomo, Cyprus": {
+  "title": "Trikomo, Cyprus",
+  "qid": "Q344055",
+  "coord": [
+   35.2875,
+   33.89166667
+  ]
+ },
+ "Tripylos": null,
+ "Trooditissa Monastery": {
+  "title": "Trooditissa Monastery",
+  "qid": "Q1330216",
+  "coord": [
+   34.9129,
+   32.8383
+  ]
+ },
+ "Troodos (village)": null,
+ "Troodos Mountains": {
+  "title": "Troodos Mountains",
+  "qid": "Q466628",
+  "coord": [
+   34.91666667,
+   32.83333333
+  ]
+ },
+ "Troodos, Cyprus": null,
+ "Tsada": {
+  "title": "Tsada",
+  "qid": "Q3559631",
+  "coord": [
+   34.83555556,
+   32.47472222
+  ]
+ },
+ "Tymvos Makedonitissas": null,
+ "Varosha": {
+  "title": "Varosha",
+  "qid": "Q12274641",
+  "coord": null
+ },
+ "Varosha, Famagusta": {
+  "title": "Varosha, Famagusta",
+  "qid": "Q75666",
+  "coord": [
+   35.11083333,
+   33.95361111
+  ]
+ },
+ "Vasa Koilaniou": {
+  "title": "Vasa Koilaniou",
+  "qid": "Q7916293",
+  "coord": [
+   34.83305556,
+   32.79111111
+  ]
+ },
+ "Vasilikos (river)": {
+  "title": "Vasilikos (river)",
+  "qid": "Q22988543",
+  "coord": [
+   34.71944444,
+   33.31972222
+  ]
+ },
+ "Vasilikos Energy Center": null,
+ "Vasilikos Port": null,
+ "Vavla": {
+  "title": "Vavla",
+  "qid": "Q7917510",
+  "coord": [
+   34.84111111,
+   33.26777778
+  ]
+ },
+ "Venetian walls of Nicosia": {
+  "title": "Walls of Nicosia",
+  "qid": "Q7919752",
+  "coord": null
+ },
+ "Vouni (Cyprus)": null,
+ "Vouni (Limassol)": null,
+ "Vouni Palace": null,
+ "Vouni, Limassol": null,
+ "Walls of Famagusta": null,
+ "Xeros (river)": null,
+ "Xeros Potamos": null,
+ "Xylofagou": {
+  "title": "Xylofagou",
+  "qid": "Q8045452",
+  "coord": [
+   34.975,
+   33.85166667
+  ]
+ },
+ "Xylotymbou": {
+  "title": "Xylotymbou",
+  "qid": "Q81490",
+  "coord": [
+   35.01666667,
+   33.75
+  ]
+ },
+ "Yeronisos": {
+  "title": "Yeronisos",
+  "qid": "Q9146697",
+  "coord": null
+ },
+ "Yialias River": null,
+ "Yialousa": {
+  "title": "Yialousa",
+  "qid": "Q1014262",
+  "coord": [
+   35.53555556,
+   34.18944444
+  ]
+ },
+ "Zoopigi": {
+  "title": "Zoopigi",
+  "qid": "Q370519",
+  "coord": [
+   34.86305556,
+   33.015
+  ]
+ },
+ "Zygi": {
+  "title": "Zygi",
+  "qid": "Q73787",
+  "coord": [
+   34.73333333,
+   33.33333333
+  ]
+ }
+}

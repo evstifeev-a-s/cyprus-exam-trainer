@@ -1,0 +1,81 @@
+/* Разделы «Экзамены», «Лица», «Карта». */
+:root{ --sea:#dbe7ea; --land:#f6f3e8; --land2:#efe9d6 }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --sea:#15232a; --land:#262b20; --land2:#2e3426 } }
+:root[data-theme="dark"]{ --sea:#15232a; --land:#262b20; --land2:#2e3426 }
+nav.tabs{display:grid;grid-template-columns:repeat(3,1fr)}
+button.small{padding:6px 10px;font-size:13px;font-weight:500}
+.seg{display:flex;gap:0}
+.seg button{border-radius:0;padding:8px 12px;font-size:14px}
+.seg button:first-child{border-radius:10px 0 0 10px} .seg button:last-child{border-radius:0 10px 10px 0;border-left:0}
+.lv{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;margin-top:6px;background:var(--line)}
+.lv.lv1{background:var(--accent)} .lv.lv2{background:var(--ok)}
+/* Экзамены */
+.xlist{display:flex;flex-direction:column;gap:8px}
+.xrow{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:14px}
+.xrow .xt{font-weight:700} .xrow .xr{font-size:13px;font-weight:500;color:var(--muted);text-align:right}
+.xrow.pass .xr{color:var(--ok)} .xrow.mid .xr{color:var(--accent)} .xrow.fail .xr{color:var(--bad)}
+.xclock{font-weight:700;color:var(--fg)} .xclock.warn{color:var(--bad)}
+.xdots{display:grid;grid-template-columns:repeat(13,1fr);gap:4px}
+.xd{padding:5px 0;font-size:11px;font-weight:600;border-radius:6px;min-width:0;color:var(--muted)}
+.xd.an{background:var(--surface2);color:var(--fg)} .xd.ok{border-color:var(--ok);color:var(--ok)} .xd.bad{border-color:var(--bad);color:var(--bad)}
+.xd.cur{outline:2px solid var(--accent);outline-offset:1px;color:var(--fg)}
+.xq{font-size:19px;line-height:1.35}
+.xopts{display:flex;flex-direction:column;gap:8px}
+.xo{text-align:left;font-weight:500;padding:12px 14px;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.xo.sel{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--surface2)}
+.xo.ok{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);color:var(--ok)}
+.xo.bad{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad);color:var(--bad)}
+.xo:disabled{opacity:1}
+.xro{font-size:13px;color:var(--muted);font-weight:400}
+.xwhy{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.xwr{font-size:14px;color:var(--muted)}
+.xwe{font-size:15px;line-height:1.4}
+.xscore{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:15px;line-height:1.5}
+.xscore b{font-family:var(--display);font-size:26px}
+.xreview{display:flex;flex-direction:column;gap:10px}
+.xrv{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.xrv.ok{border-left-color:var(--ok)}
+.xrq{font-weight:600;display:flex;gap:8px} .xn{color:var(--muted);font-variant-numeric:tabular-nums}
+.xra{font-size:15px} .xok{color:var(--ok);font-weight:600} .xbad{color:var(--bad);font-weight:600;text-decoration:line-through} .xmiss{color:var(--bad)}
+/* Лица */
+.pg{display:flex;flex-direction:column;gap:6px}
+.pgh{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.pgh h2{margin-top:10px}
+.prow{display:flex;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pm{display:flex;flex-direction:column;gap:3px;min-width:0}
+.pn{font-weight:700;overflow-wrap:anywhere} .pr{font-size:14px;color:var(--muted)} .pt{font-size:14px;overflow-wrap:anywhere}
+.psince{font-size:12px;border-radius:6px;padding:0 6px;background:var(--surface2);white-space:nowrap}
+/* Карта */
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--sea);touch-action:manipulation}
+.cymap{display:block;width:100%;height:auto}
+.cymap .sea{fill:var(--sea)}
+.cymap .dist{fill:var(--land);stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4}
+.cymap .dist:nth-of-type(odd){fill:var(--land2)}
+.cymap .dist.hl,.cymap .base.hl{fill:var(--accent);fill-opacity:.55}
+.cymap .base{fill:var(--surface2);stroke:var(--muted);stroke-width:1}
+.cymap .occ{stroke:none;pointer-events:none}
+.cymap .hatch{stroke:var(--bad);stroke-width:1.6;opacity:.28}
+.cymap .bz{fill:var(--muted);opacity:.35;stroke:none;pointer-events:none}
+.cymap .gline{fill:none;stroke:var(--bad);stroke-width:2;stroke-dasharray:6 4;opacity:.8}
+.cymap .coast{fill:none;stroke:var(--fg);stroke-width:1.6;stroke-linejoin:round}
+.cymap .dname{font:700 34px var(--text);fill:var(--muted);text-anchor:middle;opacity:.85;pointer-events:none;paint-order:stroke;stroke:var(--land);stroke-width:6px}
+.cymap .dot{fill:var(--muted);stroke:var(--surface);stroke-width:2;cursor:pointer}
+.cymap .dot.lv1{fill:var(--accent)} .cymap .dot.lv2{fill:var(--ok)}
+.cymap .dot.sel{stroke:var(--fg);stroke-width:3}
+.cymap .pin{fill:var(--bad);stroke:#fff;stroke-width:3}
+.cymap .pin-ring{fill:none;stroke:var(--bad);stroke-width:3;opacity:.6}
+.cymap .mark circle{fill:var(--surface);stroke:var(--fg);stroke-width:4}
+.cymap .mark text{font:800 34px var(--display);fill:var(--fg);text-anchor:middle}
+.cymap .mark.ok circle{stroke:var(--ok);stroke-width:5} .cymap .mark.ok text{fill:var(--ok)}
+.cymap .mark.bad circle{stroke:var(--bad);stroke-width:5} .cymap .mark.bad text{fill:var(--bad)}
+.mcat{display:flex;flex-direction:column}
+.mch{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;font-weight:600}
+.mch[aria-expanded="true"]{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.mcn{font-size:13px;color:var(--muted);font-weight:500}
+.mplist{display:flex;flex-direction:column;border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;background:var(--surface);overflow:hidden}
+.mp{display:grid;grid-template-columns:auto 1fr;column-gap:8px;text-align:left;border:0;border-radius:0;border-top:1px solid var(--line);padding:8px 12px;font-weight:600;font-size:15px}
+.mp:first-child{border-top:0}
+.mp .lv{grid-row:span 2}
+.mp .mpru{grid-column:2;font-size:13px;color:var(--muted);font-weight:400}
+.mp.sel{background:var(--surface2)}
+.note.small{font-size:12px}

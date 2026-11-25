@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2896679 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="11189710950" visible="true" version="2" changeset="148234430" timestamp="2024-03-05T06:04:34Z" user="GTECNIIGATA" uid="2614764" lat="37.3709723" lon="138.5967295"/>
+ <node id="11189710951" visible="true" version="2" changeset="148234430" timestamp="2024-03-05T06:04:34Z" user="GTECNIIGATA" uid="2614764" lat="37.3709658" lon="138.5966867"/>
+ <node id="11189710952" visible="true" version="2" changeset="148234430" timestamp="2024-03-05T06:04:34Z" user="GTECNIIGATA" uid="2614764" lat="37.3709486" lon="138.5966908"/>
+ <node id="11189710953" visible="true" version="2" changeset="148234430" timestamp="2024-03-05T06:04:34Z" user="GTECNIIGATA" uid="2614764" lat="37.3709374" lon="138.5966165"/>
+ <node id="11189710954" visible="true" version="2" changeset="148234430" timestamp="2024-03-05T06:04:34Z" user="GTECNIIGATA" uid="2614764" lat="37.3710119" lon="138.5965986"/>
+ <node id="11189710955" visible="true" version="2" changeset="157833032" timestamp="2024-10-13T12:35:31Z" user="Niklaus Weiss" uid="511916" lat="45.2029499" lon="19.3633551"/>
+ <node id="11189710956" visible="true" version="1" changeset="141239836" timestamp="2023-09-14T05:53:24Z" user="*Martin*" uid="4815" lat="34.6049554" lon="32.8230272">
+  <tag k="name:el" v="Κόλπος Επισκοπής"/>
+  <tag k="name:en" v="Episkopi Bay"/>
+  <tag k="name:tr" v="Piskobu Körfezi"/>
+  <tag k="natural" v="bay"/>
+ </node>
+ <node id="11189710957" visible="true" version="2" changeset="142508554" timestamp="2023-10-13T07:03:16Z" user="*Martin*" uid="4815" lat="35.2500000" lon="34.0000000">
+  <tag k="alt_name:sk" v="Famagustský záliv"/>
+  <tag k="name" v="Kólpos Ammóchostou"/>
+  <tag k="name:el" v="Kólpos Ammóchostou"/>
+  <tag k="name:sk" v="Ammóchostoský záliv"/>
+  <tag k="natural" v="bay"/>
+ </node>
+ <node id="11189710958" visible="true" version="1" changeset="141239836" timestamp="2023-09-14T05:53:24Z" user="*Martin*" uid="4815" lat="34.8919279" lon="33.7353312">
+  <tag k="name" v="Kólpos Lárnakos"/>
+  <tag k="name:el" v="Kólpos Lárnakos"/>
+  <tag k="name:en" v="Larnaca Bay"/>
+  <tag k="name:sk" v="Larnacký záliv"/>
+  <tag k="natural" v="bay"/>
+ </node>
+ <node id="11189710959" visible="true" version="1" changeset="141239836" timestamp="2023-09-14T05:53:24Z" user="*Martin*" uid="4815" lat="34.6130996" lon="33.1858927">
+  <tag k="name" v="Kólpos Akrotíri"/>
+  <tag k="name:el" v="Kólpos Akrotíri"/>
+  <tag k="name:en" v="Akrotiri Bay"/>
+  <tag k="name:sk" v="Akrotirijský záliv"/>
+  <tag k="natural" v="bay"/>
+ </node>
+ <node id="11189710960" visible="true" version="3" changeset="192217741" timestamp="2026-11-20T09:35:14Z" user="Tommizanot" uid="23396370" lat="35.2500000" lon="32.8333333">
+  <tag k="name" v="Güzelyurt Körfezi"/>
+  <tag k="name:el" v="Kólpos Mórfou"/>
+  <tag k="name:en" v="Morphou Bay"/>
+  <tag k="name:it" v="Baia di Morfou"/>
+  <tag k="name:sk" v="Mórfouský záliv"/>
+  <tag k="name:tr" v="Güzelyurt Körfezi"/>
+  <tag k="natural" v="bay"/>
+ </node>
+ <node id="11189710961" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+ <node id="11189710962" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+ <node id="11189710963" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+ <node id="11189710964" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+ <node id="11189710965" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+ <node id="11189710966" visible="false" version="2" changeset="153352866" timestamp="2024-06-30T01:54:21Z" user="Fizzie-DWG" uid="461130"/>
+</osm>

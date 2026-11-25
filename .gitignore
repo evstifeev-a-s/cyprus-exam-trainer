@@ -1,2 +1,6 @@
 make_meta.js
-work/
+# work/: sources, scripts and data behind index.html; environments and caches stay out
+work/**/.venv/
+__pycache__/
+*.pyc
+work/**/chrome-profile/

@@ -1,0 +1,86 @@
+{
+ "Γιαλιάς": {
+  "lat": 35.08387,
+  "lon": 33.49233,
+  "len_km": 76.5,
+  "src": "OSM waterway (28 ways: way/346377035, way/346255003, way/346482982 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Πεδιαίος": {
+  "lat": 35.1814,
+  "lon": 33.5044,
+  "len_km": 118.1,
+  "src": "OSM waterway (3 ways: relation/13058293, way/1367643936, way/703973683), point on the river nearest to the middle between its two far ends"
+ },
+ "Σερράχης": {
+  "lat": 35.20055,
+  "lon": 33.0044,
+  "len_km": 21.1,
+  "src": "OSM waterway (2 ways: relation/16794656, way/893395981), point on the river nearest to the middle between its two far ends"
+ },
+ "Έζουσα": {
+  "lat": 34.8776,
+  "lon": 32.5502,
+  "len_km": 41.8,
+  "src": "OSM waterway (13 ways: way/15584013, way/396771970, way/191097540 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Διάριζος": {
+  "lat": 34.83966,
+  "lon": 32.72025,
+  "len_km": 45.9,
+  "src": "OSM waterway (1 ways: relation/12557908), point on the river nearest to the middle between its two far ends"
+ },
+ "Καργώτης": {
+  "lat": 35.04225,
+  "lon": 32.87372,
+  "len_km": 125.8,
+  "src": "OSM waterway (1 ways: relation/18821838), point on the river nearest to the middle between its two far ends"
+ },
+ "Ξερός Ποταμός": {
+  "lat": 34.81809,
+  "lon": 32.62546,
+  "len_km": 29.8,
+  "src": "OSM waterway (7 ways: way/8035239, way/15584447, way/886049323 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Οβγός": {
+  "lat": 35.21831,
+  "lon": 33.03863,
+  "len_km": 0.0,
+  "src": "OSM waterway (1 ways: way/51352047), point on the river nearest to the middle between its two far ends"
+ },
+ "Βασιλικός": {
+  "lat": 34.76693,
+  "lon": 33.29847,
+  "len_km": 9.3,
+  "src": "OSM waterway (5 ways: way/1252484517, way/1252484522, way/34385303 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Γαρύλλης": {
+  "lat": 34.76705,
+  "lon": 32.98765,
+  "len_km": 17.6,
+  "src": "OSM waterway (43 ways: way/672300586, way/1157192912, way/673569987 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Κρυός": {
+  "lat": 34.82521,
+  "lon": 32.85531,
+  "len_km": 34.1,
+  "src": "OSM waterway (18 ways: way/1341543666, way/1447247438, way/1182706975 …), point on the river nearest to the middle between its two far ends"
+ },
+ "Πεντάσχοινος": {
+  "lat": 34.76675,
+  "lon": 33.40073,
+  "len_km": 3.5,
+  "src": "OSM waterway (3 ways: way/1252321162, way/1252321163, way/1551732409), point on the river nearest to the middle between its two far ends"
+ },
+ "Ποταμός Χρυσοχούς (Σταυρός της Ψώκας)": {
+  "lat": 34.98534,
+  "lon": 32.55314,
+  "len_km": 20.9,
+  "src": "OSM waterway (2 ways: way/1192241646, way/587686319), point on the river nearest to the middle between its two far ends"
+ },
+ "Σέτραχος (ποταμός της Μαραθάσας)": {
+  "lat": 35.05058,
+  "lon": 32.84252,
+  "len_km": 165.5,
+  "src": "OSM waterway (2 ways: relation/18828367, way/1251735957), point on the river nearest to the middle between its two far ends"
+ }
+}
